@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="GvS%qe)R$Q(6gSLQO^o6">index</variable><variable id="P5W[3xe#2,mCv!2/pVnN">yhtftyrl,bcv,</variable></variables><block type="pxt-on-start" id="YSQ63+VlaKxji]79s~pB" x="0" y="0"><statement name="HANDLER"><block type="pxt_controls_for" id="Sl2q|C^!9|0?.DXL^=MX"><value name="VAR"><block type="variables_get_reporter" id="/gUv=5X68w|C8!ABh$fV" deletable="false"><field name="VAR" id="GvS%qe)R$Q(6gSLQO^o6">index</field></block></value><value name="TO"><shadow type="math_whole_number" id="+?1MHdWx_EPJ@C[.l$zo"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="%?att_=7XUc$PO+qY,mR"><field name="LEDS">`
+        # . . . # 
+        # . . . # 
+        # # # # # 
+        # . . . # 
+        # . . . #
+        `</field><next><block type="device_show_number" id="|OinW]w:R1c2)k{A0)u}"><value name="number"><shadow type="math_number" id="bvqS`#,t_)hwls=}B[;)"><field name="NUM">0</field></shadow><block type="variables_get" id="ZuI9x*vnTKanPAR.(hU2"><field name="VAR" id="GvS%qe)R$Q(6gSLQO^o6">index</field></block></value></block></next></block></statement></block></statement></block></xml>
